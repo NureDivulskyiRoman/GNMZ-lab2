@@ -1,0 +1,63 @@
+[project]
+name = "stable-diffusion-dreambooth-lab"
+output_dir = "outputs"
+artifacts_dir = "artifacts"
+seed = 42
+low_vram = true
+
+[models]
+base_id = "stable-diffusion-v1-5/stable-diffusion-v1-5"
+inpaint_id = "stable-diffusion-v1-5/stable-diffusion-inpainting"
+depth_id = "sd2-community/stable-diffusion-2-depth"
+
+[dataset]
+path = "images"
+metadata_path = "metadata.jsonl"
+expected_images = 20
+unique_token = "sks"
+class_noun = "dog"
+
+[inference]
+width = 512
+height = 512
+num_inference_steps = 30
+guidance_scale = 7.5
+negative_prompt = "blurry, low quality, distorted, deformed, bad anatomy"
+contexts = [
+  "on a wooden table",
+  "in the snow",
+  "in a futuristic kitchen",
+  "floating in space",
+]
+
+[training]
+script_version = "v0.38.0"
+resolution = 512
+train_batch_size = 1
+gradient_accumulation_steps = 1
+learning_rate = 0.00005
+max_train_steps = 200
+checkpointing_steps = 100
+checkpoints_total_limit = 2
+validation_epochs = 25
+num_validation_images = 2
+lora_rank = 4
+mixed_precision = "fp16"
+gradient_checkpointing = true
+pre_compute_text_embeddings = true
+use_8bit_adam = false
+enable_xformers = false
+allow_tf32 = false
+with_prior_preservation = false
+num_class_images = 30
+prior_loss_weight = 1.0
+
+[lab1]
+text_prompt = "Palette knife painting of an autumn cityscape"
+text_negative_prompt = "oversaturated, blurry, low quality"
+guidance_prompt = "A collie dog with a pink hat"
+guidance_values = [2.0, 8.0, 12.0]
+diy_prompt = "A watercolor painting of a small robot reading a book"
+img2img_prompt = "A detailed oil painting of the same dog in warm cinematic light"
+inpaint_prompt = "A small friendly robot in the background, high resolution"
+depth_prompt = "An oil painting of the same dog, cinematic lighting"

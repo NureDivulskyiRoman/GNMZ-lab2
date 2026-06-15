@@ -1,0 +1,21 @@
+file_name,source_image,augmentation,text
+images/dog_01_01_orig.jpeg,dog_01.jpeg,orig,a photo of sks dog
+images/dog_01_02_flip.jpeg,dog_01.jpeg,flip,a photo of sks dog
+images/dog_01_03_rotp_bright.jpeg,dog_01.jpeg,rotp_bright,a photo of sks dog
+images/dog_01_04_rotn_contrast.jpeg,dog_01.jpeg,rotn_contrast,a photo of sks dog
+images/dog_02_01_orig.jpeg,dog_02.jpeg,orig,a photo of sks dog
+images/dog_02_02_flip.jpeg,dog_02.jpeg,flip,a photo of sks dog
+images/dog_02_03_rotp_bright.jpeg,dog_02.jpeg,rotp_bright,a photo of sks dog
+images/dog_02_04_rotn_contrast.jpeg,dog_02.jpeg,rotn_contrast,a photo of sks dog
+images/dog_03_01_orig.jpeg,dog_03.jpeg,orig,a photo of sks dog
+images/dog_03_02_flip.jpeg,dog_03.jpeg,flip,a photo of sks dog
+images/dog_03_03_rotp_bright.jpeg,dog_03.jpeg,rotp_bright,a photo of sks dog
+images/dog_03_04_rotn_contrast.jpeg,dog_03.jpeg,rotn_contrast,a photo of sks dog
+images/dog_04_01_orig.jpeg,dog_04.jpeg,orig,a photo of sks dog
+images/dog_04_02_flip.jpeg,dog_04.jpeg,flip,a photo of sks dog
+images/dog_04_03_rotp_bright.jpeg,dog_04.jpeg,rotp_bright,a photo of sks dog
+images/dog_04_04_rotn_contrast.jpeg,dog_04.jpeg,rotn_contrast,a photo of sks dog
+images/dog_05_01_orig.jpeg,dog_05.jpeg,orig,a photo of sks dog
+images/dog_05_02_flip.jpeg,dog_05.jpeg,flip,a photo of sks dog
+images/dog_05_03_rotp_bright.jpeg,dog_05.jpeg,rotp_bright,a photo of sks dog
+images/dog_05_04_rotn_contrast.jpeg,dog_05.jpeg,rotn_contrast,a photo of sks dog

@@ -1,0 +1,10 @@
+{
+  "name": "dog-example-dreambooth-lora-augmented-20",
+  "base_dataset": "diffusers/dog-example",
+  "images": 20,
+  "original_images": 5,
+  "augmentation_policy": "Original + horizontal mirror + small rotations/brightness/contrast. For demonstration only.",
+  "unique_token": "sks",
+  "class_noun": "dog",
+  "instance_prompt": "a photo of sks dog"
+}
